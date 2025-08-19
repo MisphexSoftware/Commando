@@ -70,11 +70,11 @@ local function loadWithTimeout(url: string, timeout: number?): ...any
 end
 
 local requestsDisabled = true --getgenv and getgenv().DISABLE_EagleX_REQUESTS
-local InterfaceBuild = '3K3W'
-local Release = "Build 1.68"
+local InterfaceBuild = '2K25'
+local Release = "Build 1.0"
 local EagleXFolder = "EagleX"
 local ConfigurationFolder = EagleXFolder.."/Configurations"
-local ConfigurationExtension = ".rfld"
+local ConfigurationExtension = ".EGLX"
 local settingsTable = {
 	General = {
 		-- if needs be in order just make getSetting(name)
@@ -266,47 +266,47 @@ end
 local EagleXLibrary = {
 	Flags = {},
 	Theme = {
-		Default = {
-			TextColor = Color3.fromRGB(240, 240, 240),
+RoyalMarines = {
+	TextColor = Color3.fromRGB(235, 235, 235),
 
-			Background = Color3.fromRGB(25, 25, 25),
-			Topbar = Color3.fromRGB(34, 34, 34),
-			Shadow = Color3.fromRGB(20, 20, 20),
+	Background = Color3.fromRGB(15, 25, 20), -- deep military green
+	Topbar = Color3.fromRGB(20, 35, 25), -- darker shade
+	Shadow = Color3.fromRGB(10, 15, 10),
 
-			NotificationBackground = Color3.fromRGB(20, 20, 20),
-			NotificationActionsBackground = Color3.fromRGB(230, 230, 230),
+	NotificationBackground = Color3.fromRGB(20, 30, 20),
+	NotificationActionsBackground = Color3.fromRGB(220, 220, 220),
 
-			TabBackground = Color3.fromRGB(80, 80, 80),
-			TabStroke = Color3.fromRGB(85, 85, 85),
-			TabBackgroundSelected = Color3.fromRGB(210, 210, 210),
-			TabTextColor = Color3.fromRGB(240, 240, 240),
-			SelectedTabTextColor = Color3.fromRGB(50, 50, 50),
+	TabBackground = Color3.fromRGB(40, 70, 50), -- commando green
+	TabStroke = Color3.fromRGB(45, 80, 55),
+	TabBackgroundSelected = Color3.fromRGB(200, 200, 200),
+	TabTextColor = Color3.fromRGB(235, 235, 235),
+	SelectedTabTextColor = Color3.fromRGB(40, 40, 40),
 
-			ElementBackground = Color3.fromRGB(35, 35, 35),
-			ElementBackgroundHover = Color3.fromRGB(40, 40, 40),
-			SecondaryElementBackground = Color3.fromRGB(25, 25, 25),
-			ElementStroke = Color3.fromRGB(50, 50, 50),
-			SecondaryElementStroke = Color3.fromRGB(40, 40, 40),
+	ElementBackground = Color3.fromRGB(25, 45, 35),
+	ElementBackgroundHover = Color3.fromRGB(35, 55, 45),
+	SecondaryElementBackground = Color3.fromRGB(20, 35, 25),
+	ElementStroke = Color3.fromRGB(45, 75, 55),
+	SecondaryElementStroke = Color3.fromRGB(35, 60, 45),
 
-			SliderBackground = Color3.fromRGB(50, 138, 220),
-			SliderProgress = Color3.fromRGB(50, 138, 220),
-			SliderStroke = Color3.fromRGB(58, 163, 255),
+	SliderBackground = Color3.fromRGB(0, 63, 114), -- Royal Navy blue
+	SliderProgress = Color3.fromRGB(0, 90, 150),
+	SliderStroke = Color3.fromRGB(0, 120, 190),
 
-			ToggleBackground = Color3.fromRGB(30, 30, 30),
-			ToggleEnabled = Color3.fromRGB(0, 146, 214),
-			ToggleDisabled = Color3.fromRGB(100, 100, 100),
-			ToggleEnabledStroke = Color3.fromRGB(0, 170, 255),
-			ToggleDisabledStroke = Color3.fromRGB(125, 125, 125),
-			ToggleEnabledOuterStroke = Color3.fromRGB(100, 100, 100),
-			ToggleDisabledOuterStroke = Color3.fromRGB(65, 65, 65),
+	ToggleBackground = Color3.fromRGB(25, 35, 25),
+	ToggleEnabled = Color3.fromRGB(0, 100, 0), -- Commando green
+	ToggleDisabled = Color3.fromRGB(90, 90, 90),
+	ToggleEnabledStroke = Color3.fromRGB(0, 120, 0),
+	ToggleDisabledStroke = Color3.fromRGB(120, 120, 120),
+	ToggleEnabledOuterStroke = Color3.fromRGB(180, 150, 30), -- gold accent
+	ToggleDisabledOuterStroke = Color3.fromRGB(60, 60, 60),
 
-			DropdownSelected = Color3.fromRGB(40, 40, 40),
-			DropdownUnselected = Color3.fromRGB(30, 30, 30),
+	DropdownSelected = Color3.fromRGB(35, 55, 45),
+	DropdownUnselected = Color3.fromRGB(25, 40, 30),
 
-			InputBackground = Color3.fromRGB(30, 30, 30),
-			InputStroke = Color3.fromRGB(65, 65, 65),
-			PlaceholderColor = Color3.fromRGB(178, 178, 178)
-		},
+	InputBackground = Color3.fromRGB(25, 35, 25),
+	InputStroke = Color3.fromRGB(55, 75, 65),
+	PlaceholderColor = Color3.fromRGB(180, 180, 180)
+},
 
 		Ocean = {
 			TextColor = Color3.fromRGB(230, 240, 240),
